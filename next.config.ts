@@ -15,6 +15,7 @@ const nextConfig: NextConfig = {
    * Confirmed from the live GoDaddy sitemap: the old online store lived under /ols.
    * TODO: once the Google Search Console "Pages" export is provided, add a 301 for every
    * remaining indexed URL here so nothing 404s. No indexed URL may be lost.
+   * Done 29 Jul 2026: every URL in the GSC "Not found (404)" export is covered below.
    */
   async redirects() {
     return [
@@ -24,6 +25,19 @@ const nextConfig: NextConfig = {
       // Common GoDaddy default path variants (safe, low-risk).
       { source: "/home", destination: "/", permanent: true },
       { source: "/home-1", destination: "/", permanent: true },
+
+      // WordPress-era URLs still in Google's index. Source: Search Console
+      // "Not found (404)" export, 29 Jul 2026. The other 8 URLs in that export
+      // already resolve, because trailingSlash:false strips the slash onto a real page.
+      { source: "/services/windows-cleaning", destination: "/services/window-cleaning", permanent: true },
+      { source: "/services/residential-cleaning", destination: "/services", permanent: true },
+      // WP archive routes, wildcarded to catch siblings that were never indexed.
+      { source: "/author/:path*", destination: "/about", permanent: true },
+      { source: "/category/:path*", destination: "/blog", permanent: true },
+      // Old WP posts. No equivalent article on the new site; the blog is the closest intent.
+      { source: "/tips-to-keep-your-bedroom-fresh-and-clean", destination: "/blog", permanent: true },
+      { source: "/things-to-know-choosing-a-cleaning-service", destination: "/blog", permanent: true },
+      { source: "/hello-world", destination: "/", permanent: true },
     ];
   },
 };
