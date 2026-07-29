@@ -57,7 +57,8 @@ export default function ContactPage() {
               are available 24/7.
             </p>
 
-            <div className="mt-8 grid gap-4 sm:grid-cols-2">
+            {/* ponytail: full-width rows — the email is 222px and never fit a 2-col card */}
+            <div className="mt-8 grid gap-4">
               {methods.map((m) => (
                 <Reveal key={m.label}>
                   <a
@@ -67,9 +68,9 @@ export default function ContactPage() {
                     <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-700">
                       <Icon name={m.icon} className="size-6" />
                     </span>
-                    <span>
+                    <span className="min-w-0">
                       <span className="block text-xs font-semibold uppercase tracking-wide text-muted">{m.label}</span>
-                      <span className="mt-1 block font-medium text-ink">{m.value}</span>
+                      <span className="mt-1 block break-words font-medium text-ink">{m.value}</span>
                     </span>
                   </a>
                 </Reveal>
