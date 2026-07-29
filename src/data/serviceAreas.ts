@@ -25,7 +25,7 @@ export const serviceAreas: ServiceArea[] = [
   {
     service: "block-cleaning",
     area: "north-london",
-    metaTitle: "Block Cleaning North London | Communal Cleaning | Neo Eco",
+    metaTitle: "Block Cleaning North London | Communal Cleaning",
     metaDescription:
       "The specialist block cleaning company for North London. Reliable communal-area cleaning for managing agents across Barnet, Enfield, Camden, Islington and Haringey. Free survey.",
     h1: "Block cleaning in North London",
@@ -47,7 +47,7 @@ export const serviceAreas: ServiceArea[] = [
   {
     service: "block-cleaning",
     area: "central-london",
-    metaTitle: "Block Cleaning Central London | Communal Cleaning | Neo Eco",
+    metaTitle: "Block Cleaning Central London | Communal Cleaning",
     metaDescription:
       "Premium communal block cleaning across Central London. Hotel-standard cleaning for mansion blocks and developments, for managing agents and freeholders. Free survey.",
     h1: "Block cleaning in Central London",
@@ -68,7 +68,7 @@ export const serviceAreas: ServiceArea[] = [
   {
     service: "block-cleaning",
     area: "barnet",
-    metaTitle: "Block Cleaning Barnet | Communal Area Cleaning | Neo Eco",
+    metaTitle: "Block Cleaning Barnet | Communal Area Cleaning",
     metaDescription:
       "Specialist block and communal-area cleaning in Barnet. Reliable scheduled communal cleaning for managing agents and residential blocks across the borough. Free survey.",
     h1: "Block cleaning in Barnet",
@@ -87,7 +87,7 @@ export const serviceAreas: ServiceArea[] = [
   {
     service: "block-cleaning",
     area: "enfield",
-    metaTitle: "Block Cleaning Enfield | Communal Area Cleaning | Neo Eco",
+    metaTitle: "Block Cleaning Enfield | Communal Area Cleaning",
     metaDescription:
       "Specialist block and communal-area cleaning in Enfield. Reliable scheduled cleaning for managing agents and residential blocks across the borough. Eco-friendly. Free survey.",
     h1: "Block cleaning in Enfield",
@@ -106,7 +106,7 @@ export const serviceAreas: ServiceArea[] = [
   {
     service: "block-cleaning",
     area: "camden",
-    metaTitle: "Block Cleaning Camden | Communal Area Cleaning | Neo Eco",
+    metaTitle: "Block Cleaning Camden | Communal Area Cleaning",
     metaDescription:
       "Specialist block and communal-area cleaning in Camden. Careful communal cleaning for period conversions and modern blocks, for managing agents. Eco-friendly. Free survey.",
     h1: "Block cleaning in Camden",
@@ -125,7 +125,7 @@ export const serviceAreas: ServiceArea[] = [
   {
     service: "block-cleaning",
     area: "islington",
-    metaTitle: "Block Cleaning Islington | Communal Area Cleaning | Neo Eco",
+    metaTitle: "Block Cleaning Islington | Communal Area Cleaning",
     metaDescription:
       "Specialist block and communal-area cleaning in Islington. Careful communal cleaning for Georgian and Victorian conversions and modern blocks. Eco-friendly. Free survey.",
     h1: "Block cleaning in Islington",
@@ -144,7 +144,7 @@ export const serviceAreas: ServiceArea[] = [
   {
     service: "block-cleaning",
     area: "haringey",
-    metaTitle: "Block Cleaning Haringey | Communal Area Cleaning | Neo Eco",
+    metaTitle: "Block Cleaning Haringey | Communal Area Cleaning",
     metaDescription:
       "Specialist block and communal-area cleaning in Haringey. Reliable scheduled communal cleaning for managing agents and estates across the borough. Eco-friendly. Free survey.",
     h1: "Block cleaning in Haringey",
@@ -165,7 +165,7 @@ export const serviceAreas: ServiceArea[] = [
   {
     service: "pressure-washing",
     area: "north-london",
-    metaTitle: "Pressure Washing North London | Communal Areas | Neo Eco",
+    metaTitle: "Pressure Washing North London | Communal Areas",
     metaDescription:
       "Communal pressure washing across North London. Restore forecourts, paths, steps and car parks for residential blocks and managing agents. Eco-friendly. Free survey.",
     h1: "Pressure washing in North London",
@@ -184,7 +184,7 @@ export const serviceAreas: ServiceArea[] = [
   {
     service: "pressure-washing",
     area: "camden",
-    metaTitle: "Pressure Washing Camden | Communal Areas | Neo Eco",
+    metaTitle: "Pressure Washing Camden | Communal Areas",
     metaDescription:
       "Communal pressure washing in Camden. Restore entrances, steps, paths and forecourts on period and modern blocks, with surface-safe methods. Free survey.",
     h1: "Pressure washing in Camden",
@@ -203,7 +203,7 @@ export const serviceAreas: ServiceArea[] = [
   {
     service: "pressure-washing",
     area: "islington",
-    metaTitle: "Pressure Washing Islington | Communal Areas | Neo Eco",
+    metaTitle: "Pressure Washing Islington | Communal Areas",
     metaDescription:
       "Communal pressure washing in Islington. Restore entrances, steps, paths and forecourts on Georgian and Victorian blocks, with surface-safe methods. Free survey.",
     h1: "Pressure washing in Islington",
@@ -224,7 +224,7 @@ export const serviceAreas: ServiceArea[] = [
   {
     service: "jet-washing",
     area: "north-london",
-    metaTitle: "Jet Washing North London | Communal Restoration | Neo Eco",
+    metaTitle: "Jet Washing North London | Communal Restoration",
     metaDescription:
       "Communal jet washing across North London. Deep restoration of courtyards, block paving, steps and drains, with moss removal and re-sanding. Free survey.",
     h1: "Jet washing in North London",
@@ -245,7 +245,7 @@ export const serviceAreas: ServiceArea[] = [
   {
     service: "jet-washing",
     area: "watford",
-    metaTitle: "Jet Washing Watford | Communal Restoration | Neo Eco",
+    metaTitle: "Jet Washing Watford | Communal Restoration",
     metaDescription:
       "Specialist communal jet washing in Watford. Real projects across The Reeds and a major courtyard restoration at Ashleigh Court for Rendall & Rittner. Free survey.",
     h1: "Jet washing in Watford",
@@ -267,7 +267,7 @@ export const serviceAreas: ServiceArea[] = [
   {
     service: "jet-washing",
     area: "hertfordshire",
-    metaTitle: "Jet Washing Hertfordshire | Communal Cleaning | Neo Eco",
+    metaTitle: "Jet Washing Hertfordshire | Communal Cleaning",
     metaDescription:
       "Communal jet washing and pressure washing across Hertfordshire. Real Watford projects for managing agents including Rendall & Rittner. Restoration and maintenance. Free survey.",
     h1: "Jet washing in Hertfordshire",
@@ -290,7 +290,7 @@ export const serviceAreas: ServiceArea[] = [
   {
     service: "carpet-cleaning",
     area: "north-london",
-    metaTitle: "Communal Carpet Cleaning North London | Neo Eco",
+    metaTitle: "Communal Carpet Cleaning North London",
     metaDescription:
       "Professional communal carpet cleaning across North London. Deep clean hallway and stairwell carpets in residential blocks, lift embedded soil, extend carpet life. Free quote.",
     h1: "Communal carpet cleaning in North London",
@@ -309,7 +309,7 @@ export const serviceAreas: ServiceArea[] = [
   {
     service: "carpet-cleaning",
     area: "west-london",
-    metaTitle: "Communal Carpet Cleaning West London | Chiswick | Neo Eco",
+    metaTitle: "Communal Carpet Cleaning West London | Chiswick",
     metaDescription:
       "Professional communal carpet cleaning across West London. Real project at Chiswick Gate, Blocks A, F and G, for Rendall & Rittner. Deep clean hallway carpets. Free quote.",
     h1: "Communal carpet cleaning in West London",

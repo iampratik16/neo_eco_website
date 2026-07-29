@@ -40,7 +40,7 @@ export const services: Service[] = [
     image: "service-block-cleaning",
     icon: "Building2",
     tagline: "Communal-area cleaning for blocks of flats and managing agents.",
-    metaTitle: "Block Cleaning London | Communal Area Cleaning | Neo Eco",
+    metaTitle: "Block Cleaning London | Communal Area Cleaning",
     metaDescription:
       "Specialist block cleaning and communal-area cleaning for managing agents and freeholders across London. Reliable, eco-friendly, 24/7. Get a free site survey.",
     h1: "Block cleaning and communal-area cleaning across London",
@@ -98,7 +98,7 @@ export const services: Service[] = [
     image: "service-pressure-washing",
     icon: "SprayCan",
     tagline: "Restore communal forecourts, paths, steps and car parks.",
-    metaTitle: "Pressure Washing London | Communal Area Cleaning | Neo Eco",
+    metaTitle: "Pressure Washing London | Communal Area Cleaning",
     metaDescription:
       "Professional communal pressure washing for residential blocks across London. Forecourts, paths, steps, car parks and facades restored. Eco-friendly. Free survey.",
     h1: "Communal pressure washing for residential blocks",
@@ -154,7 +154,7 @@ export const services: Service[] = [
     image: "service-jet-washing",
     icon: "Waves",
     tagline: "Deep restoration of communal paving, courtyards and drains.",
-    metaTitle: "Jet Washing London & Watford | Communal Cleaning | Neo Eco",
+    metaTitle: "Jet Washing London & Watford | Communal Cleaning",
     metaDescription:
       "Professional jet washing for communal courtyards, block paving, steps and drains across London and Watford. Moss removal, drain clearing, re-sanding. Free survey.",
     h1: "Jet washing for communal courtyards, paving and steps",
@@ -209,7 +209,7 @@ export const services: Service[] = [
     image: "service-carpet-cleaning",
     icon: "Layers",
     tagline: "Deep cleaning for communal hallway and stairwell carpets.",
-    metaTitle: "Communal Carpet Cleaning London | Block Carpets | Neo Eco",
+    metaTitle: "Communal Carpet Cleaning London | Block Carpets",
     metaDescription:
       "Professional communal carpet cleaning for residential blocks across London. Deep clean hallway and stairwell carpets, lift embedded soil, extend carpet life. Free quote.",
     h1: "Communal carpet cleaning for residential blocks",
@@ -264,7 +264,7 @@ export const services: Service[] = [
     image: "service-window-cleaning",
     icon: "PanelsTopLeft",
     tagline: "Streak-free communal glass, entrances and external windows.",
-    metaTitle: "Communal Window Cleaning London | Block Glass | Neo Eco",
+    metaTitle: "Communal Window Cleaning London | Block Glass",
     metaDescription:
       "Professional communal window and glass cleaning for residential blocks across London. Streak-free entrances, communal glass and external windows. Free quote.",
     h1: "Communal window cleaning for residential blocks",
@@ -311,7 +311,7 @@ export const services: Service[] = [
     image: "service-end-of-tenancy-cleaning",
     icon: "KeyRound",
     tagline: "Thorough move-out cleans that leave a flat ready to let.",
-    metaTitle: "End of Tenancy Cleaning London | Move Out Clean | Neo Eco",
+    metaTitle: "End of Tenancy Cleaning London | Move Out Clean",
     metaDescription:
       "Professional end-of-tenancy cleaning across London. Thorough move-out cleans for flats and apartments that leave the property ready to let. Eco-friendly. Free quote.",
     h1: "End-of-tenancy cleaning across London",
@@ -358,7 +358,7 @@ export const services: Service[] = [
     image: "service-stone-cleaning",
     icon: "Gem",
     tagline: "Gentle restoration of stone, masonry and building facades.",
-    metaTitle: "Stone Cleaning London | Facade & Masonry Cleaning | Neo Eco",
+    metaTitle: "Stone Cleaning London | Facade & Masonry Cleaning",
     metaDescription:
       "Professional stone and masonry cleaning for residential buildings across London. Gentle facade restoration that lifts grime without damaging the stone. Free survey.",
     h1: "Stone and facade cleaning for residential buildings",
