@@ -26,6 +26,8 @@ export const metadata: Metadata = {
   creator: business.name,
   alternates: { canonical: "/" },
   openGraph: { type: "website", locale: "en_GB", siteName: business.name, url: SITE_URL },
+  // Google Search Console site verification. Must stay to keep the property verified.
+  verification: { google: "b61hR0sCYy3U-B2AztII9nH9aIz61p1HZJCIiQ41Zvw" },
 };
 
 // Set the .js class before paint so reveal animations never hide content for no-JS clients.
