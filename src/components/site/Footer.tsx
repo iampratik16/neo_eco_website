@@ -83,9 +83,39 @@ export function Footer() {
 
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-5 py-6 text-xs sm:flex-row sm:px-8">
-          <p>
-            &copy; {year} {business.name}. All rights reserved.
-          </p>
+          <div className="flex flex-col items-center gap-1 sm:items-start">
+            <p>
+              &copy; {year} {business.name}. All rights reserved. Made by{" "}
+              <a
+                href="https://radlabs.tech/"
+                target="_blank"
+                rel="noopener"
+                className="underline decoration-white/30 underline-offset-2 transition-colors hover:text-white"
+              >
+                Radlabs Technologies
+              </a>
+            </p>
+            <p className="text-white/50">
+              Also from Radlabs:{" "}
+              <a
+                href="https://radlabs.design/"
+                target="_blank"
+                rel="noopener"
+                className="transition-colors hover:text-white"
+              >
+                Radlabs Design
+              </a>
+              {" \u00b7 "}
+              <a
+                href="https://nexasi.finance/"
+                target="_blank"
+                rel="noopener"
+                className="transition-colors hover:text-white"
+              >
+                Nexasi Finance
+              </a>
+            </p>
+          </div>
           <div className="flex items-center gap-4">
             <Link href="/areas" className="hover:text-white">
               Service areas
