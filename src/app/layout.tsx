@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Sora, Inter } from "next/font/google";
 import "./globals.css";
 import { business } from "@/data/business";
@@ -33,6 +34,11 @@ export const metadata: Metadata = {
 // Set the .js class before paint so reveal animations never hide content for no-JS clients.
 const JS_FLAG = `document.documentElement.classList.add('js')`;
 
+// GA4. Unset (local dev, previews) means no tag ships at all, so dev traffic never
+// pollutes the property. ponytail: relies on GA4 Enhanced measurement for client-side
+// route changes; add a usePathname() listener only if page_view counts come up short.
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
+
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en-GB" className={`${sora.variable} ${inter.variable}`}>
@@ -49,6 +55,14 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <main id="main">{children}</main>
         <Footer />
         <FloatingActions />
+        {GA_ID && (
+          <>
+            <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+            <Script id="ga4" strategy="afterInteractive">
+              {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}');`}
+            </Script>
+          </>
+        )}
       </body>
     </html>
   );
