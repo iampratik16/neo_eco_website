@@ -43,7 +43,17 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
   const service = serviceBySlug(post.service);
   const area = areaBySlug(post.area);
-  const related = posts.filter((p) => p.slug !== post.slug && p.area === post.area).slice(0, 3);
+  // Rotate through same-area siblings instead of always taking the newest three.
+  // `posts` is sorted newest first, so slice(0, 3) handed every post the same
+  // three, and the five oldest Watford case studies ended up with one inbound
+  // link each (the blog index) against a site median of 50. Linking the next
+  // three cyclically gives every post three sibling links and costs nothing.
+  const siblings = posts.filter((p) => p.area === post.area);
+  const self = Math.max(0, siblings.findIndex((p) => p.slug === post.slug));
+  const related = Array.from(
+    { length: Math.min(3, siblings.length - 1) },
+    (_, i) => siblings[(self + 1 + i) % siblings.length],
+  );
   const dateLabel = new Date(post.date).toLocaleDateString("en-GB", { year: "numeric", month: "long" });
   const crumbs = [
     { name: "Blog", path: "/blog" },

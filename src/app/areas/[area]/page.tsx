@@ -4,7 +4,7 @@ import Link from "next/link";
 import { areaBySlug, areaSlugs } from "@/data/areas";
 import { services } from "@/data/services";
 import { serviceAreas } from "@/data/serviceAreas";
-import { postsByArea } from "@/data/blog";
+import { postsForArea } from "@/data/blog";
 import { pageMetadata } from "@/lib/seo";
 import { breadcrumbSchema, serviceSchema } from "@/lib/schema";
 import { JsonLd } from "@/components/site/JsonLd";
@@ -40,7 +40,7 @@ export default async function AreaDetailPage({ params }: { params: Promise<{ are
   const moneyPages = serviceAreas.filter((sa) => sa.area === a.slug);
   const moneyServiceSlugs = new Set(moneyPages.map((m) => m.service));
   const neighbours = a.neighbours.map((slug) => areaBySlug(slug)).filter((x) => x !== undefined);
-  const localPosts = postsByArea(a.slug).slice(0, 3);
+  const localPosts = postsForArea(a.slug, 3, a.slug);
   const crumbs = [
     { name: "Areas", path: "/areas" },
     { name: a.name, path: `/areas/${a.slug}` },
