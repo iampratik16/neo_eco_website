@@ -15,7 +15,7 @@ import { CTABanner } from "@/components/sections/CTABanner";
 export const metadata: Metadata = pageMetadata({
   title: "FAQ | Block Cleaning Questions Answered",
   description:
-    "Answers to common questions about block cleaning, communal-area cleaning, costs, eco-friendly products, areas covered and how to get a free quote from Neo Eco Cleaning.",
+    "Answers on block cleaning costs, communal-area schedules, eco-friendly products, areas covered and how to book a free quote from Neo Eco Cleaning.",
   path: "/faq",
   image: "service-block-cleaning",
 });

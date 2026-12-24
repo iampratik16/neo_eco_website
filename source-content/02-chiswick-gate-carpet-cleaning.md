@@ -3,7 +3,7 @@
 SEO PACK (paste these into your CMS fields, not the page body)
 ============================================================
 Meta title:      Communal Carpet Cleaning London: Chiswick Gate Case Study
-Meta description: Neo Eco Cleaning's professional communal carpet cleaning at Chiswick Gate (Blocks A, F and G) lifted tired hallway carpets back to life. See the before and after.
+Meta description: Professional communal carpet cleaning at Chiswick Gate (Blocks A, F and G) lifted tired hallway carpets back to life. See the before and after.
 URL slug:        /blog/chiswick-gate-communal-carpet-cleaning
 Primary keyword: communal carpet cleaning London
 Secondary keywords: professional carpet cleaning, residential block carpet cleaning, hallway carpet cleaning, communal hallway cleaning, deep carpet cleaning, Rendall & Rittner cleaning

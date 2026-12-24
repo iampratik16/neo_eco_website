@@ -19,7 +19,7 @@ import { CTABanner } from "@/components/sections/CTABanner";
 export const metadata: Metadata = pageMetadata({
   title: "Our Work | Communal Cleaning & Jet Washing Projects",
   description:
-    "Real communal cleaning and jet washing projects by Neo Eco Cleaning, including Ashleigh Court and The Reeds in Watford and Chiswick Gate in West London, for managing agents.",
+    "Communal cleaning and jet washing projects for managing agents, including Ashleigh Court and The Reeds in Watford and Chiswick Gate in West London.",
   path: "/our-work",
   image: "case-jet-courtyard",
 });

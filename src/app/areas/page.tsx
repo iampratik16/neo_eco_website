@@ -16,7 +16,7 @@ import { services } from "@/data/services";
 export const metadata: Metadata = pageMetadata({
   title: "Areas We Cover | North & Central London Block Cleaning",
   description:
-    "Neo Eco Cleaning covers North London, Central London, West and East London, Watford and Hertfordshire, including priority boroughs Barnet, Enfield, Camden, Islington and Haringey.",
+    "Block cleaning across North, Central, West and East London, Watford and Hertfordshire. Priority boroughs: Barnet, Enfield, Camden, Islington, Haringey.",
   path: "/areas",
   image: "area-north-london",
 });

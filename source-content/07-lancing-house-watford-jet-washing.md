@@ -3,7 +3,7 @@
 SEO PACK (paste these into your CMS fields, not the page body)
 ============================================================
 Meta title:      Planned Maintenance Jet Washing: Lancing House, Watford
-Meta description: Regular jet washing prevents costly restoration later. See how planned communal cleaning at Lancing House, The Reeds, Watford keeps the block in great shape.
+Meta description: Regular jet washing prevents costly restoration later. See how planned communal cleaning keeps Lancing House, The Reeds, Watford in great shape.
 URL slug:        /blog/lancing-house-watford-planned-maintenance-jet-washing
 Primary keyword: planned maintenance jet washing
 Secondary keywords: regular communal cleaning, preventative pressure washing, block maintenance schedule, annual jet washing contract, managing agent maintenance, The Reeds Watford

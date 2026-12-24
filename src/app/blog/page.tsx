@@ -15,7 +15,7 @@ import { CTABanner } from "@/components/sections/CTABanner";
 export const metadata: Metadata = pageMetadata({
   title: "Case Studies & Insights | Block Cleaning Blog",
   description:
-    "Real communal cleaning and jet washing case studies from Neo Eco Cleaning, with practical lessons for managing agents on keeping residential blocks clean and well maintained.",
+    "Communal cleaning and jet washing case studies, with practical lessons for managing agents on keeping residential blocks clean and well maintained.",
   path: "/blog",
   image: "case-jet-courtyard",
 });
