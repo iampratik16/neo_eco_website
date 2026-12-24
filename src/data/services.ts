@@ -42,7 +42,7 @@ export const services: Service[] = [
     tagline: "Communal-area cleaning for blocks of flats and managing agents.",
     metaTitle: "Block Cleaning London | Communal Area Cleaning",
     metaDescription:
-      "Specialist block cleaning and communal-area cleaning for managing agents and freeholders across London. Reliable, eco-friendly, 24/7. Get a free site survey.",
+      "Specialist block and communal-area cleaning for managing agents and freeholders across London. Reliable, eco-friendly, 24/7. Free site survey.",
     h1: "Block cleaning and communal-area cleaning across London",
     answer:
       "Neo Eco Cleaning is a specialist block cleaning company that keeps the communal areas of residential blocks clean, safe and presentable for managing agents, freeholders and residents across North London, Central London and the surrounding boroughs.",
@@ -100,7 +100,7 @@ export const services: Service[] = [
     tagline: "Restore communal forecourts, paths, steps and car parks.",
     metaTitle: "Pressure Washing London | Communal Area Cleaning",
     metaDescription:
-      "Professional communal pressure washing for residential blocks across London. Forecourts, paths, steps, car parks and facades restored. Eco-friendly. Free survey.",
+      "Communal pressure washing for residential blocks across London. Forecourts, paths, steps, car parks and facades restored. Eco-friendly. Free survey.",
     h1: "Communal pressure washing for residential blocks",
     answer:
       "Neo Eco Cleaning provides professional pressure washing for the communal hard surfaces of residential blocks across London, restoring forecourts, paths, steps, bin stores and car parks that have been dulled by dirt, algae and grime.",
@@ -156,7 +156,7 @@ export const services: Service[] = [
     tagline: "Deep restoration of communal paving, courtyards and drains.",
     metaTitle: "Jet Washing London & Watford | Communal Cleaning",
     metaDescription:
-      "Professional jet washing for communal courtyards, block paving, steps and drains across London and Watford. Moss removal, drain clearing, re-sanding. Free survey.",
+      "Jet washing for communal courtyards, block paving, steps and drains across London and Watford. Moss removal, drain clearing, re-sanding. Free survey.",
     h1: "Jet washing for communal courtyards, paving and steps",
     answer:
       "Neo Eco Cleaning provides high-pressure jet washing for residential blocks across London, Watford and Hertfordshire, restoring communal courtyards, block paving, steps and drains where moss, weed growth and ingrained grime have taken hold.",
@@ -211,7 +211,7 @@ export const services: Service[] = [
     tagline: "Deep cleaning for communal hallway and stairwell carpets.",
     metaTitle: "Communal Carpet Cleaning London | Block Carpets",
     metaDescription:
-      "Professional communal carpet cleaning for residential blocks across London. Deep clean hallway and stairwell carpets, lift embedded soil, extend carpet life. Free quote.",
+      "Communal carpet cleaning for residential blocks across London. Deep clean hallway and stairwell carpets and lift embedded soil. Free quote.",
     h1: "Communal carpet cleaning for residential blocks",
     answer:
       "Neo Eco Cleaning provides professional communal carpet cleaning for residential blocks across London, deep cleaning hallway and stairwell carpets to lift embedded dirt that ordinary vacuuming cannot reach.",
@@ -266,7 +266,7 @@ export const services: Service[] = [
     tagline: "Streak-free communal glass, entrances and external windows.",
     metaTitle: "Communal Window Cleaning London | Block Glass",
     metaDescription:
-      "Professional communal window and glass cleaning for residential blocks across London. Streak-free entrances, communal glass and external windows. Free quote.",
+      "Communal window and glass cleaning for residential blocks across London. Streak-free entrances, communal glass and external windows. Free quote.",
     h1: "Communal window cleaning for residential blocks",
     answer:
       "Neo Eco Cleaning provides communal window and glass cleaning for residential blocks across London, keeping entrance glass, communal windows and external glazing streak-free and bright.",
@@ -313,7 +313,7 @@ export const services: Service[] = [
     tagline: "Thorough move-out cleans that leave a flat ready to let.",
     metaTitle: "End of Tenancy Cleaning London | Move Out Clean",
     metaDescription:
-      "Professional end-of-tenancy cleaning across London. Thorough move-out cleans for flats and apartments that leave the property ready to let. Eco-friendly. Free quote.",
+      "End-of-tenancy cleaning across London. Thorough move-out cleans for flats and apartments, leaving the property ready to let. Free quote.",
     h1: "End-of-tenancy cleaning across London",
     answer:
       "Neo Eco Cleaning provides thorough end-of-tenancy cleaning for flats and apartments across London, leaving a property spotless and ready to let or hand back at the end of a tenancy.",
@@ -360,7 +360,7 @@ export const services: Service[] = [
     tagline: "Gentle restoration of stone, masonry and building facades.",
     metaTitle: "Stone Cleaning London | Facade & Masonry Cleaning",
     metaDescription:
-      "Professional stone and masonry cleaning for residential buildings across London. Gentle facade restoration that lifts grime without damaging the stone. Free survey.",
+      "Stone and masonry cleaning for residential buildings across London. Gentle facade restoration that lifts grime without damaging stone. Free survey.",
     h1: "Stone and facade cleaning for residential buildings",
     answer:
       "Neo Eco Cleaning provides gentle stone and masonry cleaning for residential buildings across London, lifting grime, pollution and biological staining from facades and stonework without damaging the surface.",

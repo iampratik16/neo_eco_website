@@ -15,9 +15,9 @@ import { Stats } from "@/components/sections/Stats";
 import { CTABanner } from "@/components/sections/CTABanner";
 
 export const metadata: Metadata = pageMetadata({
-  title: "About Neo Eco Cleaning | Eco Block Cleaning Specialists",
+  title: "About Us | Eco Block Cleaning Specialists",
   description:
-    "Neo Eco Cleaning is a North London block cleaning specialist with 50+ years of combined experience, genuine eco credentials and a Quality Guarantee. Clean Green, Live Clean.",
+    "North London block cleaning specialists with 50+ years of combined experience, genuine eco credentials and a Quality Guarantee. Clean Green, Live Clean.",
   path: "/about",
   image: "eco-green",
 });

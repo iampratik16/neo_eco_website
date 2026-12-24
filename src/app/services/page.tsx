@@ -16,7 +16,7 @@ import { regions, priorityBoroughs } from "@/data/areas";
 export const metadata: Metadata = pageMetadata({
   title: "Cleaning Services for Residential Blocks | London",
   description:
-    "Block cleaning, pressure washing, jet washing, carpet cleaning and more for residential blocks across London. One accountable, eco-friendly team. Free site survey.",
+    "Block cleaning, pressure washing, jet washing and carpet cleaning for residential blocks across London. One accountable, eco-friendly team. Free survey.",
   path: "/services",
   image: "service-block-cleaning",
 });

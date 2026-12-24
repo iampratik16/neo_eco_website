@@ -3,7 +3,7 @@
 SEO PACK (paste these into your CMS fields, not the page body)
 ============================================================
 Meta title:      Eco-Friendly Jet Washing in Watford: Roedean House
-Meta description: Powerful cleaning without harsh chemicals. See how Neo Eco Cleaning's eco-friendly jet washing restored communal areas at Roedean House, The Reeds, Watford.
+Meta description: Powerful cleaning without harsh chemicals. See how eco-friendly jet washing restored communal areas at Roedean House, The Reeds, Watford.
 URL slug:        /blog/roedean-house-watford-eco-friendly-jet-washing
 Primary keyword: eco-friendly jet washing
 Secondary keywords: sustainable pressure washing, low chemical communal cleaning, green cleaning Watford, eco cleaning North London, environmentally friendly block cleaning, The Reeds Watford

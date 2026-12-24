@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   ...pageMetadata({
     title: "Block Cleaning North London",
     description:
-      "Neo Eco Cleaning is a specialist block and communal-area cleaning company for managing agents across North London and Central London. Eco-friendly, 24/7, rated 5.0. Free survey.",
+      "Specialist block and communal-area cleaning for managing agents across North London and Central London. Eco-friendly products, 24/7 cover, free survey.",
     path: "/",
     image: "hero-block-exterior",
   }),

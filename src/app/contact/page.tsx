@@ -15,7 +15,7 @@ import { QuoteForm } from "@/components/sections/QuoteForm";
 export const metadata: Metadata = pageMetadata({
   title: "Contact | Get a Free Block Cleaning Quote",
   description:
-    "Get a free, no-obligation site survey and quote for block cleaning across London. Call 07768 066860, email hello@neoecocleaning.co.uk, or send us a message. Available 24/7.",
+    "Free, no-obligation site survey and quote for block cleaning across London. Call 07768 066860 or email hello@neoecocleaning.co.uk. Available 24/7.",
   path: "/contact",
   image: "hero-lobby",
 });

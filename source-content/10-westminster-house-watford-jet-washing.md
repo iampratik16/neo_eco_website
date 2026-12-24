@@ -2,7 +2,7 @@
 ============================================================
 SEO PACK (paste these into your CMS fields, not the page body)
 ============================================================
-Meta title:      Safer Communal Stairs: Jet Washing at Westminster House, Watford
+Meta title:      Watford Jet Washing: Safer Stairs at Westminster House
 Meta description: Clean communal stairs are safer stairs. See how Neo Eco Cleaning's jet washing improved step safety at Westminster House, The Reeds, Watford.
 URL slug:        /blog/westminster-house-watford-communal-stair-jet-washing
 Primary keyword: communal stair cleaning
