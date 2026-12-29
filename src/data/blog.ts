@@ -111,3 +111,20 @@ export const postBySlug = (slug: string): BlogPost | undefined => posts.find((p)
 export const postSlugs = posts.map((p) => p.slug);
 export const postsByArea = (area: string) => posts.filter((p) => p.area === area);
 export const postsByService = (service: string) => posts.filter((p) => p.service === service);
+
+/**
+ * Up to `n` case studies for an area, starting at an offset derived from `seed`.
+ *
+ * `posts` is sorted newest first, so every caller doing `.slice(0, 3)` surfaced
+ * the SAME three posts and the back catalogue collected no internal links at
+ * all: five of the ten sat on one inbound link each against a site median of 50.
+ * Giving each page its own stable offset spreads the links across the catalogue
+ * without changing what any page says. Same seed, same posts, every build.
+ */
+export function postsForArea(area: string, n = 3, seed = ""): BlogPost[] {
+  const pool = postsByArea(area);
+  if (pool.length === 0) return [];
+  const h = [...seed].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+  const start = h % pool.length;
+  return Array.from({ length: Math.min(n, pool.length) }, (_, i) => pool[(start + i) % pool.length]);
+}

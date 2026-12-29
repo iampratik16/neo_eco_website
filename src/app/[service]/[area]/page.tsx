@@ -4,7 +4,7 @@ import Link from "next/link";
 import { serviceBySlug } from "@/data/services";
 import { areaBySlug } from "@/data/areas";
 import { serviceAreaBy, serviceAreaParams, serviceAreaSiblings } from "@/data/serviceAreas";
-import { postsByArea } from "@/data/blog";
+import { postsForArea } from "@/data/blog";
 import { business } from "@/data/business";
 import { pageMetadata } from "@/lib/seo";
 import { serviceSchema, breadcrumbSchema } from "@/lib/schema";
@@ -50,7 +50,7 @@ export default async function ServiceAreaPage({ params }: { params: Promise<{ se
   if (!sa || !s || !a) notFound();
 
   const siblings = serviceAreaSiblings(service, area, 4);
-  const localPosts = postsByArea(area).slice(0, 3);
+  const localPosts = postsForArea(area, 3, `${service}-${area}`);
   const crumbs = [
     { name: "Services", path: "/services" },
     { name: s.name, path: `/services/${s.slug}` },
